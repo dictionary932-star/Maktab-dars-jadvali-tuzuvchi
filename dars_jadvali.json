@@ -1,0 +1,20 @@
+{
+    "10-A": {
+        "nomi": "10-A",
+        "rahbar": "Abdullayeva Fotima Shukurillayevna",
+        "jadval": {
+            "Dushanba": [],
+            "Seshanba": [],
+            "Chorshanba": [],
+            "Payshanba": [],
+            "Juma": [],
+            "Shanba": [
+                {
+                    "fan": "Ingiliz tili",
+                    "oqituvchi": "Gavhar",
+                    "xona": "1"
+                }
+            ]
+        }
+    }
+}
